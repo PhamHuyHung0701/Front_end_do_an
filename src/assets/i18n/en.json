@@ -1,0 +1,92 @@
+{
+    "PROJECT": {
+        "NAME": "dEchoTech",
+        "OWNER": "Deeko"
+    },
+    "LANGUAGE": {
+        "VI": "Vietnamese",
+        "EN": "English",
+        "LO": "Lao",
+        "ZH": "Chinese",
+        "CHOOSE_LANGUAGE": "Choose language"
+    },
+    "MESSAGE": {
+        "TITLE": {
+            "SUCCESS": "Success",
+            "ERROR": "Error",
+            "WARNING": "Warning",
+            "INFO": "Information"
+        },
+        "COMMON": {
+            "BAD_REQUEST": "Bad request"
+        }
+    },
+    "COMMON": {
+        "NOT_FOUND": "Requested resource is not available",
+        "ACCESS_DENIED": "Permission denied, you do not have access to this resource",
+        "GO_TO_HOME": "Go to Home",
+        "REQUIRED": "Required",
+        "SERVER_ERROR": "Server error, please try again later",
+        "SERVER_BUSY": "Server is busy, please try again later",
+        "ORDER": "No."
+    },
+    "TOPBAR": {
+        "NOTIFICATION": "Notification"
+    },
+    "MENU_ITEM": {
+        "DASHBOARD": "Dashboard",
+        "ACCOUNT": "Account",
+        "CHANGE_PASSWORD": "Change password",
+        "LOGOUT": "Logout"
+    },
+    "BUTTON": {
+        "UNDO": "Undo",
+        "REFRESH": "Refresh",
+        "SAVE_DATA": "Save data",
+        "SEARCH": "Search",
+        "EXPAND_ALL": "Expand all",
+        "COLLAPSE_ALL": "Collapse all",
+        "BACK": "Back"
+    },
+    "AUTH": {
+        "SIGN_IN": "Sign in",
+        "SIGN_UP": "Sign up",
+        "SIGN_OUT": "Sign out",
+        "ACCOUNT": "Account",
+        "EMAIL": "Email",
+        "PASSWORD": "Password",
+        "ENTER_ACCOUNT": "Enter account",
+        "ENTER_PASSWORD": "Enter password",
+        "ENTER_CONFIRM_PASSWORD": "Enter confirm password",
+        "REMEMBER_ME": "Remember me",
+        "FORGOT_PASSWORD": "Forgot password?",
+        "RESET_PASSWORD": "Reset password",
+        "CONFIRM_PASSWORD": "Confirm password",
+        "NEW_PASSWORD": "New password",
+        "CHANGE_PASSWORD": "Change password",
+        "OLD_PASSWORD": "Old password",
+        "SEND_RESET_PASSWORD": "Send reset password request",
+        "RESET_PASSWORD_SUCCESS": "Reset password successfully",
+        "RESET_PASSWORD_FAILED": "Reset password failed",
+        "RESET_PASSWORD_EMAIL_SUBJECT": "Reset password request",
+        "PASSWORD_STRONG": "Strong password",
+        "PASSWORD_MEDIUM": "Medium password",
+        "PASSWORD_WEAK": "Weak password",
+        "SPECIAL_CHAR_REQUIRED": "At least 1 special character",
+        "LOWERCASE_REQUIRED": "At least 1 lowercase letter",
+        "UPPERCASE_REQUIRED": "At least 1 uppercase letter",
+        "NUMBER_REQUIRED": "At least 1 number",
+        "PASSWORD_LENGTH_RANGE": "Minimum length of {0}, maximum of {1} characters",
+        "DONT_HAVE_ACCOUNT": "Don't have an account?",
+        "MISSING_ACCOUNT": "Please enter account",
+        "MISSING_PASSWORD": "Please enter password",
+        "MISSING_CONFIRM_PASSWORD": "Please enter confirm password",
+        "HAVE_ACCOUNT": "Already have an account?",
+        "ACCOUNT_INVALID": "Account is invalid",
+        "ACCOUNT_REQUIRED": "Minimum length of {0}, maximum of {1} characters, no special characters",
+        "PASSWORD_INVALID": "Password is invalid",
+        "PASSWORD_NOT_MATCH": "Password does not match",
+        "SESSION_EXPIRED": "Your session has expired. Please login again",
+        "CONTACT_ADMIN": "Please contact the administrator for assistance"
+    }
+}

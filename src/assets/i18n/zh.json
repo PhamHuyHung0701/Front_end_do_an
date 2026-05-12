@@ -1,0 +1,85 @@
+{
+    "LANGUAGE": {
+        "VI": "越南语",
+        "EN": "英语",
+        "LO": "老挝语",
+        "ZH": "中文",
+        "CHOOSE_LANGUAGE": "选择语言"
+    },
+    "MESSAGE": {
+        "TITLE": {
+            "SUCCESS": "成功",
+            "ERROR": "错误",
+            "WARNING": "警告",
+            "INFO": "信息"
+        },
+        "COMMON": {
+            "BAD_REQUEST": "请求无效"
+        }
+    },
+    "COMMON": {
+        "NOT_FOUND": "请求的资源不可用",
+        "GO_TO_HOME": "返回首页",
+        "REQUIRED": "必填",
+        "SERVER_ERROR": "服务器错误",
+        "ORDER": "序号"
+    },
+    "TOPBAR": {
+        "NOTIFICATION": "通知"
+    },
+    "MENU_ITEM": {
+        "DASHBOARD": "仪表盘",
+        "ACCOUNT": "账户",
+        "CHANGE_PASSWORD": "更改密码",
+        "LOGOUT": "注销"
+    },
+    "BUTTON": {
+        "UNDO": "Undo",
+        "REFRESH": "Refresh",
+        "SAVE_DATA": "Save data",
+        "SEARCH": "Search",
+        "EXPAND_ALL": "Expand all",
+        "COLLAPSE_ALL": "Collapse all",
+        "BACK": "Back"
+    },
+    "AUTH": {
+        "SIGN_IN": "登录",
+        "SIGN_UP": "注册",
+        "SIGN_OUT": "退出",
+        "ACCOUNT": "账户",
+        "EMAIL": "电子邮件",
+        "PASSWORD": "密码",
+        "ENTER_ACCOUNT": "输入账户",
+        "ENTER_PASSWORD": "输入密码",
+        "ENTER_CONFIRM_PASSWORD": "输入确认密码",
+        "REMEMBER_ME": "记住我",
+        "FORGOT_PASSWORD": "忘记密码？",
+        "RESET_PASSWORD": "重置密码",
+        "CONFIRM_PASSWORD": "确认密码",
+        "NEW_PASSWORD": "新密码",
+        "CHANGE_PASSWORD": "更改密码",
+        "OLD_PASSWORD": "旧密码",
+        "SEND_RESET_PASSWORD": "发送重置密码请求",
+        "RESET_PASSWORD_SUCCESS": "密码重置成功",
+        "RESET_PASSWORD_FAILED": "密码重置失败",
+        "RESET_PASSWORD_EMAIL_SUBJECT": "密码重置请求",
+        "PASSWORD_STRONG": "密码强度高",
+        "PASSWORD_MEDIUM": "密码强度中等",
+        "PASSWORD_WEAK": "密码强度低",
+        "SPECIAL_CHAR_REQUIRED": "至少包含 1 个特殊字符",
+        "LOWERCASE_REQUIRED": "至少包含 1 个小写字母",
+        "UPPERCASE_REQUIRED": "至少包含 1 个大写字母",
+        "NUMBER_REQUIRED": "至少包含 1 个数字",
+        "PASSWORD_LENGTH_RANGE": "最小长度为 {0}，最大长度为 {1} 个字符",
+        "DONT_HAVE_ACCOUNT": "还没有账户？",
+        "MISSING_ACCOUNT": "请输入账户",
+        "MISSING_PASSWORD": "请输入密码",
+        "MISSING_CONFIRM_PASSWORD": "请输入确认密码",
+        "HAVE_ACCOUNT": "已经有账户了？",
+        "ACCOUNT_INVALID": "账户无效",
+        "ACCOUNT_REQUIRED": "最小长度为 {0}，最大长度为 {1} 个字符，不含特殊字符",
+        "PASSWORD_INVALID": "密码无效",
+        "PASSWORD_NOT_MATCH": "密码不匹配",
+        "SESSION_EXPIRED": "您的会话已过期，请重新登录"
+    }
+}

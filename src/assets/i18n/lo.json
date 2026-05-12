@@ -1,0 +1,86 @@
+{
+    "LANGUAGE": {
+        "VI": "ລາວ",
+        "EN": "ອັງກິດ",
+        "LO": "ລາວ",
+        "ZH": "ຈີນ",
+        "CHOOSE_LANGUAGE": "ເລືອກພາສາ"
+    },
+    "MESSAGE": {
+        "TITLE": {
+            "SUCCESS": "ສຳເລັດ",
+            "ERROR": "ຜິດພາດ",
+            "WARNING": "ເຕືອນ",
+            "INFO": "ຂໍ້ມູນ"
+        },
+        "COMMON": {
+            "BAD_REQUEST": "ຄໍາຮ້ອງສະຫນອງບໍ່ຖືກຕ້ອງ"
+        }
+    },
+    "COMMON": {
+        "NOT_FOUND": "ບໍ່ພົບທີ່ຂໍ້ມູນທີ່ຮ້ອງຂໍ",
+        "GO_TO_HOME": "ໄປຫາໜ້າຫຼັກ",
+        "REQUIRED": "ຕ້ອງການ",
+        "SERVER_ERROR": "ມີບັນຫາກັບເຊີບເວີ",
+        "ORDER": "ລຳດັບ"
+    },
+    "TOPBAR": {
+        "NOTIFICATION": "ການແຈ້ງເຕືອນ"
+    },
+    "MENU_ITEM": {
+        "DASHBOARD": "ແຜງຄວບຄຸມ",
+        "ACCOUNT": "ບັນຊີ",
+        "CHANGE_PASSWORD": "ປ່ຽນລະຫັດຜ່ານ",
+        "LOGOUT": "ອອກລະບົບ"
+    },
+    "BUTTON": {
+        "UNDO": "Undo",
+        "REFRESH": "Refresh",
+        "SAVE_DATA": "Save data",
+        "SEARCH": "Search",
+        "EXPAND_ALL": "Expand all",
+        "COLLAPSE_ALL": "Collapse all",
+        "BACK": "Back"
+    },
+    "AUTH": {
+        "SIGN_IN": "ເຂົ້າລະບົບ",
+        "SIGN_UP": "ລົງທະບຽນ",
+        "SIGN_OUT": "ອອກລະບົບ",
+        "ACCOUNT": "ບັນຊີ",
+        "EMAIL": "ອີເມລ",
+        "PASSWORD": "ລະຫັດຜ່ານ",
+        "ENTER_ACCOUNT": "ໃສ່ບັນຊີ",
+        "ENTER_PASSWORD": "ໃສ່ລະຫັດຜ່ານ",
+        "ENTER_CONFIRM_PASSWORD": "ໃສ່ຢືນຢັນລະຫັດຜ່ານ",
+        "REMEMBER_ME": "ຈື່ຂ້ອຍໄວ້",
+        "FORGOT_PASSWORD": "ລືມລະຫັດຜ່ານ?",
+        "RESET_PASSWORD": "ປ່ຽນລະຫັດຜ່ານ",
+        "CONFIRM_PASSWORD": "ຢືນຢັນລະຫັດຜ່ານ",
+        "NEW_PASSWORD": "ລະຫັດຜ່ານໃໝ່",
+        "CHANGE_PASSWORD": "ປ່ຽນລະຫັດຜ່ານ",
+        "OLD_PASSWORD": "ລະຫັດຜ່ານເກົ່າ",
+        "SEND_RESET_PASSWORD": "ສົ່ງຄຳຮ້ອງຂໍປ່ຽນລະຫັດຜ່ານ",
+        "RESET_PASSWORD_SUCCESS": "ປ່ຽນລະຫັດຜ່ານສຳເລັດ",
+        "RESET_PASSWORD_FAILED": "ປ່ຽນລະຫັດຜ່ານລົ້ມເຫລວ",
+        "RESET_PASSWORD_EMAIL_SUBJECT": "ຄຳຮ້ອງຂໍປ່ຽນລະຫັດຜ່ານ",
+        "PASSWORD_STRONG": "ລະຫັດຜ່ານແຂງແຮງ",
+        "PASSWORD_MEDIUM": "ລະຫັດຜ່ານປານກາງ",
+        "PASSWORD_WEAK": "ລະຫັດຜ່ານອ່ອນ",
+        "SPECIAL_CHAR_REQUIRED": "ຕ້ອງມີຕົວອັກສອນພິເສດ 1 ຕົວ",
+        "LOWERCASE_REQUIRED": "ຕ້ອງມີຕົວອັກສອນຕ່ຳ 1 ຕົວ",
+        "UPPERCASE_REQUIRED": "ຕ້ອງມີຕົວອັກສອນໃຫຍ່ 1 ຕົວ",
+        "NUMBER_REQUIRED": "ຕ້ອງມີເລກ 1 ຕົວ",
+        "PASSWORD_LENGTH_RANGE": "ຄວາມຍາວຂັ້ນຕ່ຳ {0}, ສູງສຸດ {1} ຕົວອັກສອນ",
+        "DONT_HAVE_ACCOUNT": "ທ່ານບໍ່ມີບັນຊີ?",
+        "MISSING_ACCOUNT": "ກະລຸນາໃສ່ບັນຊີ",
+        "MISSING_PASSWORD": "ກະລຸນາໃສ່ລະຫັດຜ່ານ",
+        "MISSING_CONFIRM_PASSWORD": "ກະລຸນາໃສ່ຢືນຢັນລະຫັດຜ່ານ",
+        "HAVE_ACCOUNT": "ທ່ານມີບັນຊີແລ້ວບໍ?",
+        "ACCOUNT_INVALID": "ບັນຊີບໍ່ຖືກຕ້ອງ",
+        "ACCOUNT_REQUIRED": "ຄວາມຍາວຂັ້ນຕ່ຳ {0}, ສູງສຸດ {1} ຕົວອັກສອນ, ບໍ່ມີຕົວອັກສອນພິເສດ",
+        "PASSWORD_INVALID": "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ",
+        "PASSWORD_NOT_MATCH": "ລະຫັດຜ່ານບໍ່ກົງກັນ",
+        "SESSION_EXPIRED": "ເວລາທີ່ໄດ້ຮັບໝົດອາຍຸແລ້ວ. ກະລຸນາເຂົ້າລະບົບໃໝ່",
+        "CONTACT_ADMIN": "ກະລຸນາຕິດຕໍ່ຜູ້ບໍລິຫານເພື່ອຂໍແນະນຳ"
+    }
+}
